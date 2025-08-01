@@ -1,5 +1,4 @@
-Fashion E-Commerce Platform 👗🛍️
-Overview
+
 An online clothing store built with modern web technologies. This platform allows users to browse, search, and purchase fashion items with an intuitive shopping experience.
 
 Key Features
