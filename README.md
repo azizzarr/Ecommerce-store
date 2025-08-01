@@ -13,10 +13,7 @@ Admin Panel: Manage products, orders, and users (for store owners)
 
 Technologies Used
 Frontend: React.js, Tailwind CSS
-
-Backend: Node.js, Express
-
-Database: MongoDB
+Database: MySql
 
 Payment: Stripe integration
 
